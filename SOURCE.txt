@@ -1,0 +1,5 @@
+来源仓库：https://github.com/coleifer/peewee
+冻结 commit：8b49200208d50cbf4baebc317549efc1a70e0673
+许可证：MIT
+导入日期：2026-11-29
+说明：本目录为评测底座，已剥离上游 git 历史，仅保留代码快照。
